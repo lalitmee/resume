@@ -1,8 +1,6 @@
-# Resume and Cover letter
+# Role-Targeted Resume
 
-I have created my resume and cover letter using `latex`.
-
-You can download it from [here](https://github.com/lalitmee/resume/files/13624966/Lalit_Kumar_Resume.pdf)
+LaTeX resumes for frontend, full-stack, technical-lead, and AI-developer opportunities. See [Build a resume](#build-a-resume) for the Docker-only PDF workflow.
 
 ## Build a resume
 
