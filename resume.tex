@@ -1,2 +1,8 @@
-% The primary frontend resume. Build role-specific PDFs with ./build.sh.
-\input{resume-frontend.tex}
+% Primary Senior Software Engineer resume. Build with ./build.sh current.
+\input{resume/current-preamble.tex}
+\begin{document}
+\resumeheader
+\par\vspace{4mm}
+\makecvfooter{Lalit Kumar}{Senior Software Engineer}{\thepage\ / \pageref*{LastPage}}
+\input{resume/current.tex}
+\end{document}
